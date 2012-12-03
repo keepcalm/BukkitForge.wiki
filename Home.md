@@ -1,0 +1,1 @@
+Welcome to the Bukkit4Vanilla wiki!
