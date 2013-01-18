@@ -1,3 +1,3 @@
 Welcome to the BukkitForge wiki!
 
-Please review the Issues Posting Guidelines.
+Please review the Issue_Posting_Guidelines.
