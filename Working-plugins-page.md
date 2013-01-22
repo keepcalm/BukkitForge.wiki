@@ -37,3 +37,5 @@
 * Simple Backup
 
 ## Plugin fails to load
+
+* Citadel
