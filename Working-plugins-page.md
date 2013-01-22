@@ -12,7 +12,7 @@
 * Essentials
 * BlockLog
 * PTweaks
-* AntiAdvertising
+* AntiAd
 * Project Table Dupe Fix
 * Worldedit
 * WorldGuard
@@ -36,10 +36,12 @@
 * IChat
 * Simple Backup
 * RadioBeacon: Radio signals can be sent and received by fixed radio towers, but the hand-held compass radio does not work, nor does adding text to a radio signal.
+* iBroadcast XP
 
 ## Plugin loads, but is useless
 
 * RandomSpawn: Does not actually modify spawning behavior.
+* Dynmap: Plugin loads but does not display the world, use the mod found on minecraft forums instead for now
 
 ## Plugin fails to load
 
