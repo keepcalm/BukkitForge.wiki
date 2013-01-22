@@ -2,7 +2,7 @@
 
 ## All features work
 
-## Some features do not work
+## Some features do not work, but plugin is still useful
 
 * Announcer
 * ExtraInformation
@@ -35,6 +35,10 @@
 * Herobrine
 * IChat
 * Simple Backup
+
+## Plugin loads, but is useless
+
+* RandomSpawn: Does not actually modify spawning behavior.
 
 ## Plugin fails to load
 
