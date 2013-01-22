@@ -1,5 +1,9 @@
 ### List of Working Plugins
 
+## All features work
+
+## Some features do not work
+
 * Announcer
 * ExtraInformation
 * Lockette
@@ -12,7 +16,7 @@
 * Project Table Dupe Fix
 * Worldedit
 * WorldGuard
-* WorldBorder
+* WorldBorder: Filling or clipping the world causes a crash (see [#283](https://github.com/keepcalm/BukkitForge/issues/283), [#101](https://github.com/keepcalm/BukkitForge/issues/283))
 * Core Protect
 * Buycraft
 * VoxelSniper
@@ -31,3 +35,5 @@
 * Herobrine
 * IChat
 * Simple Backup
+
+## Plugin fails to load
