@@ -37,6 +37,7 @@
 * Simple Backup
 * RadioBeacon: Radio signals can be sent and received by fixed radio towers, but the hand-held compass radio does not work, nor does adding text to a radio signal.
 * iBroadcast XP
+* MagicSpells
 
 ## Plugin loads, but is useless
 
