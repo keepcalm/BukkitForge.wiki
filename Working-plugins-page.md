@@ -5,6 +5,9 @@
 ## Some features do not work, but plugin is still useful
 
 * Announcer
+* CommandBook: low-priority command registration causes commands to not work
+* GroupManager: says that every world is called "0"
+* WatchFox
 * ExtraInformation
 * Lockette
 * Grief Prevention
@@ -17,7 +20,6 @@
 * Worldedit
 * WorldGuard
 * WorldBorder: Filling or clipping the world causes a crash (see [#283](https://github.com/keepcalm/BukkitForge/issues/283), [#101](https://github.com/keepcalm/BukkitForge/issues/283))
-* Core Protect
 * Hawkeye
 * Buycraft
 * VoxelSniper
@@ -44,7 +46,12 @@
 
 * RandomSpawn: Does not actually modify spawning behavior.
 * Dynmap: Plugin loads but does not display the world, use the mod found on minecraft forums instead for now
+* CoreProtect: Plugin loads but commands do nothing
+* LWC: Adding protections gives an error
+* PluginReloader
+* AntiCheat: Immediately kicks players
 
 ## Plugin fails to load
 
 * Citadel
+* MineBackup: Eventually crashes the server
