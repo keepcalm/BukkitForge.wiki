@@ -18,6 +18,7 @@
 * WorldGuard
 * WorldBorder: Filling or clipping the world causes a crash (see [#283](https://github.com/keepcalm/BukkitForge/issues/283), [#101](https://github.com/keepcalm/BukkitForge/issues/283))
 * Core Protect
+* Hawkeye
 * Buycraft
 * VoxelSniper
 * Plugman
