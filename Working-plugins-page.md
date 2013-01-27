@@ -41,6 +41,7 @@
 * RadioBeacon: Radio signals can be sent and received by fixed radio towers, but the hand-held compass radio does not work, nor does adding text to a radio signal.
 * iBroadcast XP
 * MagicSpells
+* BukkitUpToDate
 
 ## Plugin loads, but is useless
 
@@ -55,3 +56,7 @@
 
 * Citadel
 * MineBackup: Eventually crashes the server
+
+## Plugins that need to be confirmed if they work or not
+
+* Citizens
