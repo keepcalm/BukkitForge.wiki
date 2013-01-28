@@ -4,6 +4,7 @@
 
 ## Some features do not work, but plugin is still useful
 
+* MCMMO
 * Announcer
 * CommandBook: low-priority command registration causes commands to not work
 * GroupManager: says that every world is called "0"
