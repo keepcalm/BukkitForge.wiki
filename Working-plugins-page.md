@@ -52,6 +52,7 @@
 * LWC: Adding protections gives an error
 * PluginReloader
 * AntiCheat: Immediately kicks players
+* Citizens: Loads but crashes server when commands are used.
 
 ## Plugin fails to load
 
@@ -59,5 +60,3 @@
 * MineBackup: Eventually crashes the server
 
 ## Plugins that need to be confirmed if they work or not
-
-* Citizens
