@@ -7,7 +7,7 @@
 * Announcer
 * CommandBook: low-priority command registration causes commands to not work
 * GroupManager: says that every world is called "0"
-* WatchFox
+* WatchFox (Will lag some servers; Disable some events to prevent this)
 * ExtraInformation
 * Lockette
 * Grief Prevention
