@@ -43,6 +43,7 @@
 * iBroadcast XP
 * MagicSpells
 * BukkitUpToDate
+*ServerAI(the home and set home commands do not work)
 
 ## Plugin loads, but is useless
 
