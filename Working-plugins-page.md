@@ -61,3 +61,4 @@
 * MineBackup: Eventually crashes the server
 
 ## Plugins that need to be confirmed if they work or not
+Multiverse
