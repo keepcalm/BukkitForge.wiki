@@ -59,6 +59,7 @@
 
 * Citadel
 * MineBackup: Eventually crashes the server
+* Multiverse
 
 ## Plugins that need to be confirmed if they work or not
-Multiverse
+* MobDisguise/DisguiseCraft
