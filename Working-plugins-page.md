@@ -63,3 +63,6 @@
 
 ## Plugins that need to be confirmed if they work or not
 * MobDisguise/DisguiseCraft
+
+## Plugins that should be supported
+* Factions
