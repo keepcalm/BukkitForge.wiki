@@ -13,12 +13,12 @@
 * Announcer
 * CommandBook: low-priority command registration causes commands to not work
 * GroupManager: says that every world is called "0"
-* WatchFox (Will lag some servers; Disable some events to prevent this)
+* WatchFox: (Will lag some servers; Disable some events to prevent this)
 * ExtraInformation
 * Lockette
 * Grief Prevention
 * ClearLagg
-* Essentials (vanish command does not work)
+* Essentials: (vanish command does not work)
 * BlockLog
 * PTweaks
 * AntiAd
