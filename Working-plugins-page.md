@@ -2,6 +2,11 @@
 
 ## All features work
 
+* SecureChests
+* ProtectionStones
+* PvPNoCMD
+* SwearingBlocker
+
 ## Some features do not work, but plugin is still useful
 
 * mcMMO
@@ -44,11 +49,7 @@
 * MagicSpells
 * BukkitUpToDate
 * ServerAI(the home and set home commands do not work)
-* SecureChests
-* ProtectionStones
 * PvPToggle
-* PvPNoCMD
-* SwearingBlocker
 
 ## Plugin loads, but is useless
 
