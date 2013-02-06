@@ -75,6 +75,7 @@
 
 * MobDisguise/DisguiseCraft
 * CreativeControl/CreativeGuard
+* CreativeGates/Stargates
 
 ## Plugins that should be supported
 
