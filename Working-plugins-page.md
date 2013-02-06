@@ -59,12 +59,14 @@
 * AntiCheat: Immediately kicks players
 * Citizens: Loads but crashes server when commands are used
 * MultiWorld: Loads but gives loads of errors in the console upon startup and no commands work
+* TwoTuxLib: Loads but it can't modify anything
 
 ## Plugin fails to load
 
 * Citadel
 * MineBackup: Eventually crashes the server
 * Multiverse
+* MultiInv: Dependant on TwoTuxLib to work with newer versions of minecraft
 
 ## Plugins that need to be confirmed if they work or not
 * MobDisguise/DisguiseCraft
