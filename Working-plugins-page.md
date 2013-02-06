@@ -48,7 +48,7 @@
 * iBroadcast XP
 * MagicSpells
 * BukkitUpToDate
-* ServerAI(the home and set home commands do not work)
+* ServerAI: (the home and set home commands do not work)
 * PvPToggle
 
 ## Plugin loads, but is useless
