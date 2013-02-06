@@ -66,7 +66,7 @@
 * Citadel
 * MineBackup: Eventually crashes the server
 * Multiverse
-* MultiInv: Dependant on TwoTuxLib to work with newer versions of minecraft
+* MultiInv: Dependent on TwoTuxLib to work with newer versions of minecraft
 
 ## Plugins that need to be confirmed if they work or not
 * MobDisguise/DisguiseCraft
