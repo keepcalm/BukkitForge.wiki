@@ -18,7 +18,7 @@
 * Lockette
 * Grief Prevention
 * ClearLagg
-* Essentials
+* Essentials (vanish command does not work)
 * BlockLog
 * PTweaks
 * AntiAd
