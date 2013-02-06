@@ -77,8 +77,14 @@
 * CreativeControl/CreativeGuard
 * CreativeGates/Stargates
 * ChestShop
+* Spectate
+* sWatchdog
+* Votifier
+* PlotMe
+* iConomy
 
 ## Plugins that should be supported
 
 * Factions
 * jCommands
+* bReport
