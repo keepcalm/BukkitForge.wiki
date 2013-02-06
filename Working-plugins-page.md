@@ -82,6 +82,7 @@
 * Votifier
 * PlotMe
 * iConomy
+* playerScan
 
 ## Plugins that should be supported
 
