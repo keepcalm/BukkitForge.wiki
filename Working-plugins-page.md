@@ -76,6 +76,7 @@
 * MobDisguise/DisguiseCraft
 * CreativeControl/CreativeGuard
 * CreativeGates/Stargates
+* ChestShop
 
 ## Plugins that should be supported
 
