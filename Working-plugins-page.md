@@ -5,7 +5,6 @@
 * SecureChests
 * ProtectionStones
 * PvPNoCMD
-* SwearingBlocker
 
 ## Some features do not work, but plugin is still useful
 
@@ -50,6 +49,7 @@
 * BukkitUpToDate
 * ServerAI: (the home and set home commands do not work)
 * PvPToggle
+* SwearingBlocker: Replace Word option does not work
 
 ## Plugin loads, but is useless
 
