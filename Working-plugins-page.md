@@ -44,6 +44,10 @@
 * MagicSpells
 * BukkitUpToDate
 * ServerAI(the home and set home commands do not work)
+* SecureChests
+* ProtectionStones
+* PvPToggle
+* PvPNoCMD
 
 ## Plugin loads, but is useless
 
@@ -53,7 +57,8 @@
 * LWC: Adding protections gives an error
 * PluginReloader
 * AntiCheat: Immediately kicks players
-* Citizens: Loads but crashes server when commands are used.
+* Citizens: Loads but crashes server when commands are used
+* MultiWorld: Loads but gives loads of errors in the console upon startup and no commands work
 
 ## Plugin fails to load
 
