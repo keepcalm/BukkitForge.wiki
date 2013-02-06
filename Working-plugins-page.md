@@ -24,7 +24,7 @@
 * AntiAd
 * Project Table Dupe Fix
 * WorldEdit
-* WorldGuard
+* WorldGuard: Blacklist does not work
 * WorldBorder: Filling or clipping the world causes a crash (see [#283](https://github.com/keepcalm/BukkitForge/issues/283), [#101](https://github.com/keepcalm/BukkitForge/issues/283))
 * Hawkeye
 * Buycraft
@@ -73,6 +73,7 @@
 ## Plugins that need to be confirmed if they work or not
 
 * MobDisguise/DisguiseCraft
+* CreativeControl/CreativeGuard
 
 ## Plugins that should be supported
 
