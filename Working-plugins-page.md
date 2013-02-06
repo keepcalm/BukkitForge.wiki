@@ -71,7 +71,10 @@
 * MultiInv: Dependent on TwoTuxLib to work with newer versions of minecraft
 
 ## Plugins that need to be confirmed if they work or not
+
 * MobDisguise/DisguiseCraft
 
 ## Plugins that should be supported
+
 * Factions
+* jCommands
