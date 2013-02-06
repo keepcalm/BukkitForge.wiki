@@ -48,6 +48,7 @@
 * ProtectionStones
 * PvPToggle
 * PvPNoCMD
+* SwearingBlocker
 
 ## Plugin loads, but is useless
 
