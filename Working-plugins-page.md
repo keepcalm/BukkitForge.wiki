@@ -2,8 +2,11 @@
 
 ## All features work
 
+* Buycraft
 * ProtectionStones
 * PvPNoCMD
+* Hawkeye Reloaded
+* LWC
 
 ## Some features do not work, but plugin is still useful
 
@@ -24,8 +27,6 @@
 * WorldEdit
 * WorldGuard: Blacklist does not work
 * WorldBorder: Filling or clipping the world causes a crash (see [#283](https://github.com/keepcalm/BukkitForge/issues/283), [#101](https://github.com/keepcalm/BukkitForge/issues/283))
-* Hawkeye
-* Buycraft
 * VoxelSniper
 * Plugman
 * Hyperconomy
@@ -56,7 +57,6 @@
 * RandomSpawn: Does not actually modify spawning behavior.
 * Dynmap: Plugin loads but does not display the world, use the mod found on minecraft forums instead for now
 * CoreProtect: Plugin loads but commands do nothing
-* LWC: Adding protections gives an error
 * PluginReloader
 * AntiCheat: Immediately kicks players
 * Citizens: Loads but crashes server when commands are used
