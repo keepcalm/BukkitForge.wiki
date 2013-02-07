@@ -2,7 +2,6 @@
 
 ## All features work
 
-* SecureChests
 * ProtectionStones
 * PvPNoCMD
 
@@ -50,6 +49,7 @@
 * ServerAI: (the home and set home commands do not work)
 * PvPToggle
 * SwearingBlocker: Replace Word option does not work
+* SecureChests: Does not recognize when a locked chest is destroyed
 
 ## Plugin loads, but is useless
 
