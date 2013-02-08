@@ -60,7 +60,7 @@
 * PluginReloader
 * AntiCheat: Immediately kicks players
 * Citizens: Loads but crashes server when commands are used
-* MultiWorld: Loads but gives loads of errors in the console upon startup and no commands work
+* MultiWorld: Loads but gives loads of errors in the console upon startup and trying to goto a world crashes both client side and server side
 * TwoTuxLib: Loads but it can't modify anything
 * VanishNoPacket
 
