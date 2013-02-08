@@ -9,6 +9,7 @@
 * LWC
 * Vault
 * Lockette
+* PvPToggle
 
 ## Some features do not work, but plugin is still useful
 
@@ -48,7 +49,6 @@
 * MagicSpells
 * BukkitUpToDate
 * ServerAI: (the home and set home commands do not work)
-* PvPToggle
 * SwearingBlocker: Replace Word option does not work
 * SecureChests: Does not recognize when a locked chest is destroyed
 
