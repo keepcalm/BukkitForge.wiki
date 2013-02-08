@@ -7,6 +7,8 @@
 * PvPNoCMD
 * Hawkeye Reloaded
 * LWC
+* Vault
+* Lockette
 
 ## Some features do not work, but plugin is still useful
 
@@ -16,7 +18,6 @@
 * GroupManager: says that every world is called "0"
 * WatchFox: (Will lag some servers; Disable some events to prevent this)
 * ExtraInformation
-* Lockette
 * Grief Prevention
 * ClearLagg
 * Essentials: (vanish command does not work)
@@ -30,7 +31,6 @@
 * VoxelSniper
 * Plugman
 * Hyperconomy
-* Vault
 * ScheduledAnnouncer2
 * Mobarena
 * Mobhealth
