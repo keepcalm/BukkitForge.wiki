@@ -70,10 +70,10 @@
 * MineBackup: Eventually crashes the server
 * Multiverse
 * MultiInv: Dependent on TwoTuxLib to work with newer versions of minecraft
+* MobDisguise/DisguiseCraft
 
 ## Plugins that need to be confirmed if they work or not
 
-* MobDisguise/DisguiseCraft
 * CreativeControl/CreativeGuard
 * CreativeGates/Stargates
 * ChestShop
