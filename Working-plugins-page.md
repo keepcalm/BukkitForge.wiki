@@ -10,11 +10,13 @@
 * Vault
 * Lockette
 * PvPToggle
+* BetterBroadcast
 
 ## Some features do not work, but plugin is still useful
 
 * mcMMO
 * Announcer
+* Towny Advanced
 * CommandBook: low-priority command registration causes commands to not work
 * GroupManager: says that every world is called "0"
 * WatchFox: (Will lag some servers; Disable some events to prevent this)
@@ -55,6 +57,7 @@
 ## Plugin loads, but is useless
 
 * RandomSpawn: Does not actually modify spawning behavior.
+* Questioner: Does not give you the /accept or /deny commands.
 * Dynmap: Plugin loads but does not display the world, use the mod found on minecraft forums instead for now
 * CoreProtect: Plugin loads but commands do nothing
 * PluginReloader
