@@ -53,6 +53,7 @@
 * ServerAI: (the home and set home commands do not work)
 * SwearingBlocker: Replace Word option does not work
 * SecureChests: Does not recognize when a locked chest is destroyed
+* Votifier
 
 ## Plugin loads, but is useless
 
@@ -82,7 +83,6 @@
 * ChestShop
 * Spectate
 * sWatchdog
-* Votifier
 * PlotMe
 * iConomy
 * playerScan
