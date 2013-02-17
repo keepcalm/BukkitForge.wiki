@@ -3,6 +3,7 @@
 ## All features work
 
 * Buycraft
+* JSONApi (with custom build from Manawyrm - [JSONApi](https://github.com/Manawyrm/jsonapi))
 * ProtectionStones
 * PvPNoCMD
 * Hawkeye Reloaded
