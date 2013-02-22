@@ -93,3 +93,4 @@
 * Factions
 * jCommands
 * bReport
+* AuthMe Reloaded
