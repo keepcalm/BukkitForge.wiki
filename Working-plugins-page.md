@@ -29,7 +29,7 @@
 * PTweaks
 * AntiAd
 * Project Table Dupe Fix
-* WorldEdit
+* WorldEdit (Gives an error when trying to edit spawners.)
 * WorldGuard: Blacklist does not work
 * WorldBorder: Filling or clipping the world causes a crash (see [#283](https://github.com/keepcalm/BukkitForge/issues/283), [#101](https://github.com/keepcalm/BukkitForge/issues/283))
 * VoxelSniper
