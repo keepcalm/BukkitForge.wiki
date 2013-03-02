@@ -12,6 +12,7 @@
 * Lockette
 * PvPToggle
 * BetterBroadcast
+* GroupManager
 
 ## Some features do not work, but plugin is still useful
 
@@ -19,7 +20,6 @@
 * Announcer
 * Towny Advanced
 * CommandBook: low-priority command registration causes commands to not work
-* GroupManager: says that every world is called "0"
 * WatchFox: (Will lag some servers; Disable some events to prevent this)
 * ExtraInformation
 * Grief Prevention
