@@ -6,25 +6,33 @@
 * JSONApi (with custom build from Manawyrm - [JSONApi](https://github.com/Manawyrm/jsonapi))
 * ProtectionStones
 * PvPNoCMD
-* Hawkeye Reloaded
 * LWC
 * Vault
 * Lockette
 * PvPToggle
 * BetterBroadcast
 * GroupManager
+* Autorank
+* Lagmeter
+* Register
+* AutoCorrect
+* Questioner
 
 ## Some features do not work, but plugin is still useful
 
 * mcMMO
+* Enjin Minecraft Plugin
 * Announcer
 * Towny Advanced
+* Hawkeye Reloaded
+* Tekkitcustomizer
 * CommandBook: low-priority command registration causes commands to not work
 * WatchFox: (Will lag some servers; Disable some events to prevent this)
 * ExtraInformation
 * Grief Prevention
 * ClearLagg
 * Essentials: (vanish command does not work)
+* Essentials GeoIP
 * BlockLog
 * PTweaks
 * AntiAd
@@ -43,7 +51,6 @@
 * Rotate things
 * Tekkit toolkit
 * Automessage
-* Lagmeter
 * Herobrine
 * IChat
 * Simple Backup
