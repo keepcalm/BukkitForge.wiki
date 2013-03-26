@@ -66,8 +66,7 @@
 ## Plugin loads, but is useless
 
 * RandomSpawn: Does not actually modify spawning behavior.
-* Questioner: Does not give you the /accept or /deny commands.
-* Dynmap: Plugin loads but does not display the world, use the mod found on minecraft forums instead for now
+* Dynmap: The bukkit plugin does not work, use the forge mod instead 
 * CoreProtect: Plugin loads but commands do nothing
 * PluginReloader
 * AntiCheat: Immediately kicks players
