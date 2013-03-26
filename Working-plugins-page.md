@@ -94,9 +94,6 @@
 * PlotMe
 * iConomy
 * playerScan
-
-## Plugins that should be supported
-
 * Factions
 * jCommands
 * bReport
