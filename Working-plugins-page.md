@@ -62,6 +62,7 @@
 * SwearingBlocker: Replace Word option does not work
 * SecureChests: Does not recognize when a locked chest is destroyed
 * Votifier
+* AuthMe Reloaded
 
 ## Plugin loads, but is useless
 
@@ -96,4 +97,3 @@
 * Factions
 * jCommands
 * bReport
-* AuthMe Reloaded - THIS does WORK
