@@ -83,6 +83,7 @@
 * Multiverse
 * MultiInv: Dependent on TwoTuxLib to work with newer versions of minecraft
 * MobDisguise/DisguiseCraft
+* iConomy
 
 ## Plugins that need to be confirmed if they work or not
 
@@ -92,7 +93,6 @@
 * Spectate
 * sWatchdog
 * PlotMe
-* iConomy
 * playerScan
 * Factions
 * jCommands
