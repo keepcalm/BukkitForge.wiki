@@ -20,6 +20,7 @@
 
 ## Some features do not work, but plugin is still useful
 
+* Factions
 * mcMMO
 * Enjin Minecraft Plugin
 * Announcer
@@ -94,6 +95,5 @@
 * sWatchdog
 * PlotMe
 * playerScan
-* Factions
 * jCommands
 * bReport
