@@ -14,7 +14,7 @@
 *
 
 ## Plugins that need to be confirmed if they work or not
-*
+* Need testers for 1.5.1 plugins.
 
 ### Plugins for 1.4.7
 ## All features work
