@@ -1,5 +1,22 @@
 ### List of Working Plugins
 
+### Plugins for 1.5.1
+## All features work
+*
+
+## Some features do not work, but plugin is still useful
+*
+
+## Plugin loads, but is useless
+*
+
+## Plugin fails to load
+*
+
+## Plugins that need to be confirmed if they work or not
+*
+
+### Plugins for 1.4.7
 ## All features work
 
 * Buycraft
