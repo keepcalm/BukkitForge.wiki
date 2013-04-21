@@ -86,6 +86,7 @@
 
 ## Plugin loads, but is useless
 
+* Transporter: Teleporting from portal to portal does not work, but spawns water blocks.
 * BanHammer/BattlePunishment/FCBans: bans do not work
 * RandomSpawn: Does not actually modify spawning behavior.
 * Dynmap: The bukkit plugin does not work, use the forge mod instead 
