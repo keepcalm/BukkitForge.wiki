@@ -39,6 +39,7 @@
 
 ## Some features do not work, but plugin is still useful
 
+* Chestshop
 * Factions
 * mcMMO
 * Enjin Minecraft Plugin
@@ -111,7 +112,6 @@
 
 * CreativeControl/CreativeGuard
 * CreativeGates/Stargates
-* ChestShop
 * Spectate
 * sWatchdog
 * PlotMe
