@@ -2,7 +2,8 @@
 
 ### Plugins for 1.5.1
 ## All features work
-*
+* PwnFilter
+* 
 
 ## Some features do not work, but plugin is still useful
 *
@@ -29,7 +30,6 @@
 * Vault
 * Lockette
 * PvPToggle
-* PwnFilter
 * BetterBroadcast
 * GroupManager
 * Autorank
