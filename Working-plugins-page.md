@@ -29,6 +29,7 @@
 * Vault
 * Lockette
 * PvPToggle
+* PwnFilter
 * BetterBroadcast
 * GroupManager
 * Autorank
@@ -75,7 +76,7 @@
 * Herobrine
 * IChat
 * Simple Backup
-* RadioBeacon: Hand-help compass radio doesn't work, nor does adding text to a radio signal.
+* RadioBeacon: Hand-held compass radio doesn't work, nor does adding text to a radio signal.
 * iBroadcast XP
 * MagicSpells
 * BukkitUpToDate
