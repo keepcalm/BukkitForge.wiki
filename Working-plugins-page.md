@@ -3,6 +3,7 @@
 ### Plugins for 1.5.1
 ## All features work
 * PwnFilter
+* LagMeter
 * 
 
 ## Some features do not work, but plugin is still useful
