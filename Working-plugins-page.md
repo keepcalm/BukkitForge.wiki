@@ -4,10 +4,13 @@
 ## All features work
 * PwnFilter
 * LagMeter
-* 
-
+* OpenInv
+* Lockette
+* Starter Kit
+* World edit
+* ChatControl
 ## Some features do not work, but plugin is still useful
-*
+* Essentials - Buy, sell and trade signs don't work.
 
 ## Plugin loads, but is useless
 *
