@@ -9,6 +9,7 @@
 * Starter Kit
 * World edit
 * ChatControl
+
 ## Some features do not work, but plugin is still useful
 * Essentials - Buy, sell and trade signs don't work.
 
