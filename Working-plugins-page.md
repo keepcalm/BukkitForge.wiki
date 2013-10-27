@@ -12,6 +12,7 @@
 
 ## Some features do not work, but plugin is still useful
 * Essentials - Buy, sell and trade signs don't work.
+* WorldEdit - //wand doesn't work
 
 ## Plugin loads, but is useless
 *
