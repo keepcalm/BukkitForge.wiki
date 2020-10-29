@@ -7,7 +7,6 @@
 * OpenInv
 * Lockette
 * Starter Kit
-* World edit
 * ChatControl
 
 ## Some features do not work, but plugin is still useful
